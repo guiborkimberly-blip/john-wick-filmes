@@ -1,0 +1,58 @@
+body{ 
+   
+    color: black ;
+    
+    background: rgb(78, 93, 100);
+  
+    margin:0 px; 
+    
+    font-family: sans-serif;
+ } 
+
+ Header{ 
+    
+    border-bottom:solid 2px;  
+ 
+    padding:20 px; 
+
+    font-size:32 px; 
+
+    color:rgb(23, 71, 71) ;
+
+ }
+
+.chamada { 
+
+    background:rgb; 
+    
+    padding-bottom:80 px; 
+
+    display:flex; 
+
+    justify-content:center;
+}  
+
+.chamada{ 
+
+    margin-right:5%; 
+
+} 
+
+img { 
+
+    height:200px; 
+
+} 
+
+.categoria-videos { 
+
+    display:flex; 
+
+    overflow-x:auto; 
+}  
+
+.categoria{ 
+    padding-left:20 px; 
+
+    padding-right:20 px;
+}
